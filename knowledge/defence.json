@@ -1,0 +1,89 @@
+{
+  "metadata": {
+    "title": "Defence Jobs Knowledge Base",
+    "version": "1.0",
+    "status": "starter"
+  },
+  "organization": "Indian Defence Recruitment",
+  "categories": {
+    "Indian Army": {
+      "entries": [
+        "Agniveer",
+        "NDA",
+        "CDS",
+        "TES",
+        "TGC",
+        "SSC Tech",
+        "JAG",
+        "NCC Special Entry"
+      ]
+    },
+    "Indian Navy": {
+      "entries": [
+        "Agniveer",
+        "NDA",
+        "CDS",
+        "SSC Officer"
+      ]
+    },
+    "Indian Air Force": {
+      "entries": [
+        "AFCAT",
+        "NDA",
+        "CDS",
+        "Agniveer Vayu"
+      ]
+    },
+    "Indian Coast Guard": {
+      "entries": [
+        "Navik",
+        "Yantrik",
+        "Assistant Commandant"
+      ]
+    },
+    "DRDO": {
+      "entries": [
+        "Scientist",
+        "Technician",
+        "Apprentice"
+      ]
+    }
+  },
+  "common": {
+    "eligibility": "Varies by entry",
+    "selection_process": [
+      "Written Exam",
+      "Physical Test (where applicable)",
+      "SSB/Interview (where applicable)",
+      "Medical Examination",
+      "Document Verification"
+    ],
+    "salary": "As per rank and entry",
+    "career_growth": "Promotion according to service rules",
+    "posting": "Anywhere in India",
+    "training": "Provided after selection",
+    "books": [
+      "Lucent GK",
+      "Arihant Defence Guides",
+      "NCERT"
+    ],
+    "preparation_strategy": [
+      "Know syllabus",
+      "Daily practice",
+      "Current affairs",
+      "Mock tests",
+      "Fitness preparation"
+    ],
+    "document_verification": [
+      "Educational certificates",
+      "ID proof",
+      "Category certificate if applicable"
+    ],
+    "faqs": [
+      {
+        "question": "Is medical fitness compulsory?",
+        "answer": "Yes, as per recruitment rules."
+      }
+    ]
+  }
+}

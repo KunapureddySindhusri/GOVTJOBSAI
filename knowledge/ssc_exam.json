@@ -1,0 +1,63 @@
+{
+  "metadata": {
+    "title": "SSC Exams Knowledge Base",
+    "version": "1.0",
+    "status": "starter"
+  },
+  "organization": "Staff Selection Commission",
+  "official_website": "https://ssc.gov.in",
+  "exams": {
+    "SSC CGL": {},
+    "SSC CHSL": {},
+    "SSC MTS": {},
+    "SSC GD": {},
+    "SSC CPO": {},
+    "SSC JE": {},
+    "SSC Stenographer": {},
+    "SSC Selection Post": {},
+    "SSC JHT": {}
+  },
+  "common": {
+    "eligibility": "Varies by examination",
+    "selection_process": [
+      "Tier-I/CBT",
+      "Tier-II/Skill Test (where applicable)",
+      "Document Verification"
+    ],
+    "subjects": [
+      "General Intelligence",
+      "General Awareness",
+      "Quantitative Aptitude",
+      "English Language"
+    ],
+    "salary": "As per post and Pay Level",
+    "posting": "Across India",
+    "career_growth": "Promotion as per department rules",
+    "training": "Department-specific after appointment",
+    "document_verification": [
+      "Educational Certificates",
+      "ID Proof",
+      "Category Certificate if applicable"
+    ],
+    "preparation_strategy": [
+      "Know syllabus",
+      "Mock tests",
+      "Previous papers",
+      "Current affairs"
+    ],
+    "books": [
+      "Lucent GK",
+      "RS Aggarwal Quant",
+      "SP Bakshi English",
+      "Kiran Previous Papers"
+    ],
+    "previous_year_cutoffs": "Vary by exam, category and year",
+    "previous_year_papers": "Available from SSC and practice books",
+    "faqs": [
+      {
+        "question": "Is there negative marking?",
+        "answer": "Depends on the examination and tier."
+      }
+    ]
+  }
+}

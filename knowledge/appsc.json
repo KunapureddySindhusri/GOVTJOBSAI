@@ -1,0 +1,76 @@
+{
+  "metadata": {
+    "title": "APPSC All Groups Knowledge Base",
+    "version": "1.0",
+    "status": "Starter dataset",
+    "note": "Designed to be expanded into a comprehensive knowledge base."
+  },
+  "organization": {
+    "name": "Andhra Pradesh Public Service Commission",
+    "short_name": "APPSC",
+    "official_website": "https://psc.ap.gov.in/"
+  },
+  "groups": {
+    "group_1": {
+      "description": "Gazetted executive posts",
+      "selection_process": [
+        "Preliminary Exam",
+        "Main Examination",
+        "Interview",
+        "Document Verification"
+      ]
+    },
+    "group_2": {
+      "description": "Executive and Non-Executive posts",
+      "selection_process": [
+        "Preliminary Exam",
+        "Main Examination",
+        "Document Verification"
+      ]
+    },
+    "group_3": {
+      "description": "Panchayat and local body services",
+      "selection_process": [
+        "Written Examination",
+        "Document Verification"
+      ]
+    },
+    "group_4": {
+      "description": "Junior Assistant and equivalent posts",
+      "selection_process": [
+        "Computer Based Test/Written Exam",
+        "Document Verification"
+      ]
+    }
+  },
+  "common_sections": {
+    "eligibility": "Varies by post; generally a recognized degree for Group 1 & 2, and post-specific qualifications for Group 3 & 4.",
+    "age_limit": "Varies by notification and post.",
+    "salary": "As per Andhra Pradesh Government pay rules.",
+    "posting": "Anywhere within Andhra Pradesh.",
+    "career_growth": "Promotions based on service rules, seniority and departmental examinations.",
+    "document_verification": [
+      "Educational Certificates",
+      "Identity Proof",
+      "Community Certificate (if applicable)",
+      "Residence Certificate (if applicable)"
+    ],
+    "preparation_strategy": [
+      "Study the official syllabus",
+      "Practice previous papers",
+      "Read current affairs",
+      "Take mock tests"
+    ],
+    "books": [
+      "APPSC General Studies guides",
+      "NCERT books",
+      "AP History & Geography references"
+    ],
+    "faqs": [
+      {
+        "question": "Where are APPSC notifications published?",
+        "answer": "On the official APPSC website."
+      }
+    ]
+  }
+}

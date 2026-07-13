@@ -1,0 +1,106 @@
+{
+  "metadata": {
+    "title": "Civil Services Knowledge Base",
+    "version": "1.0",
+    "status": "starter"
+  },
+  "exam": "UPSC Civil Services Examination (CSE)",
+  "conducting_body": "Union Public Service Commission",
+  "official_website": "https://upsc.gov.in",
+  "services": [
+    "IAS",
+    "IPS",
+    "IFS",
+    "IRS",
+    "IAAS",
+    "IPoS",
+    "IDAS",
+    "IRTS",
+    "Other Group A & B Services"
+  ],
+  "eligibility": {
+    "education": "Bachelor's degree",
+    "nationality": "As per UPSC rules",
+    "age": "Varies by category"
+  },
+  "selection_process": [
+    "Preliminary Examination",
+    "Main Examination",
+    "Personality Test (Interview)",
+    "Document Verification",
+    "Medical Examination"
+  ],
+  "exam_pattern": {
+    "prelims": [
+      "General Studies I",
+      "CSAT"
+    ],
+    "mains": [
+      "Essay",
+      "GS I",
+      "GS II",
+      "GS III",
+      "GS IV",
+      "Optional Paper I",
+      "Optional Paper II",
+      "Qualifying Language Papers"
+    ],
+    "interview": "Personality Test"
+  },
+  "syllabus": [
+    "History",
+    "Geography",
+    "Polity",
+    "Economy",
+    "Environment",
+    "Science & Technology",
+    "Ethics",
+    "Current Affairs",
+    "Optional Subject"
+  ],
+  "salary": {
+    "entry_level": "Level 10 as per 7th CPC (service-dependent)",
+    "allowances": [
+      "DA",
+      "HRA",
+      "TA"
+    ]
+  },
+  "career_growth": [
+    "Training",
+    "Probation",
+    "Promotions as per service rules"
+  ],
+  "posting": "Anywhere in India depending on service/cadre",
+  "training": [
+    "LBSNAA (IAS and foundation)",
+    "Service-specific academies"
+  ],
+  "books": [
+    "NCERT",
+    "Laxmikanth Polity",
+    "Spectrum History",
+    "GC Leong",
+    "Indian Economy by Ramesh Singh"
+  ],
+  "preparation_strategy": [
+    "Complete syllabus",
+    "Current affairs",
+    "Answer writing",
+    "Mock tests",
+    "PYQs"
+  ],
+  "previous_year_cutoffs": "Varies each year and category",
+  "previous_year_papers": "Available on UPSC website",
+  "document_verification": [
+    "Degree",
+    "ID Proof",
+    "Category certificate if applicable"
+  ],
+  "faqs": [
+    {
+      "question": "Is interview compulsory?",
+      "answer": "Yes, for candidates qualifying the Main Examination."
+    }
+  ]
+}

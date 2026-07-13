@@ -1,0 +1,101 @@
+{
+  "organization": "State Bank of India",
+  "official_website": "https://sbi.co.in/web/careers",
+  "recruitment_exams": [
+    "SBI Clerk",
+    "SBI PO",
+    "SBI SO",
+    "SBI CBO"
+  ],
+  "common_information": {
+    "eligibility": "Bachelor's Degree (varies for SO/CBO)",
+    "selection_process": [
+      "Prelims (where applicable)",
+      "Mains/Written",
+      "Interview (PO/SO/CBO as applicable)",
+      "Document Verification",
+      "Medical Examination (where applicable)"
+    ],
+    "documents_required": [
+      "10th Certificate",
+      "Graduation Certificate",
+      "Aadhaar",
+      "PAN",
+      "Photo",
+      "Signature",
+      "Category Certificate (if applicable)"
+    ],
+    "training": "Induction training is provided after joining.",
+    "career_growth": "Regular internal promotions based on performance and policy.",
+    "posting": "Anywhere in India (CBO generally within selected circle initially).",
+    "government_schemes": [
+      "PMJDY",
+      "PMJJBY",
+      "PMSBY",
+      "APY",
+      "Mudra",
+      "Stand-Up India"
+    ],
+    "banking_terms": {
+      "NEFT": "National Electronic Funds Transfer",
+      "RTGS": "Real Time Gross Settlement",
+      "IMPS": "Immediate Payment Service",
+      "UPI": "Unified Payments Interface",
+      "FD": "Fixed Deposit",
+      "RD": "Recurring Deposit",
+      "NPA": "Non-Performing Asset"
+    },
+    "preparation_strategy": [
+      "Study syllabus",
+      "Practice mock tests",
+      "Solve previous papers",
+      "Read current affairs",
+      "Improve English and Quant daily"
+    ],
+    "recommended_books": [
+      "Quantitative Aptitude - R.S. Aggarwal",
+      "Objective General English - S.P. Bakshi",
+      "A Modern Approach to Verbal & Non-Verbal Reasoning - R.S. Aggarwal",
+      "Banking Awareness - Arihant"
+    ],
+    "faqs": [
+      {
+        "q": "Is SBI job permanent?",
+        "a": "Yes, regular recruitments are permanent."
+      },
+      {
+        "q": "Can final year students apply?",
+        "a": "Subject to notification conditions."
+      }
+    ]
+  },
+  "exams": {
+    "SBI Clerk": {
+      "eligibility": "Bachelor Degree",
+      "age": "20-28",
+      "pattern": "Prelims + Mains",
+      "salary": "Approx. ₹35,000-45,000 gross",
+      "promotion": "Junior Associate → Officer Cadre"
+    },
+    "SBI PO": {
+      "eligibility": "Bachelor Degree",
+      "age": "21-30",
+      "pattern": "Prelims + Mains + Interview",
+      "salary": "Approx. ₹65,000-80,000 gross",
+      "promotion": "PO → AGM and above"
+    },
+    "SBI SO": {
+      "eligibility": "Depends on specialization",
+      "pattern": "Written/Shortlisting + Interview",
+      "salary": "Depends on grade"
+    },
+    "SBI CBO": {
+      "eligibility": "Bachelor Degree + Banking Experience",
+      "pattern": "Online Test + Interview",
+      "salary": "Approx. ₹65,000+ gross"
+    }
+  },
+  "recruitment_calendar": "Notifications released as per SBI vacancies.",
+  "previous_year_cutoffs": "Refer official notifications; vary every year.",
+  "previous_year_papers": "Practice previous SBI recruitment papers for each exam."
+}

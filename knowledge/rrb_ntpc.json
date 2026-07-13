@@ -1,0 +1,57 @@
+{
+  "metadata": {
+    "title": "RRB NTPC Knowledge Base",
+    "version": "1.0"
+  },
+  "exam": "RRB NTPC",
+  "conducting_body": "Railway Recruitment Boards (RRBs)",
+  "official_website": "https://www.rrbcdg.gov.in/",
+  "eligibility": {
+    "graduate": "Bachelor's Degree",
+    "undergraduate": "12th Pass"
+  },
+  "selection_process": [
+    "CBT-1",
+    "CBT-2",
+    "Skill Test (where applicable)",
+    "Document Verification",
+    "Medical Examination"
+  ],
+  "exam_pattern": {
+    "CBT-1": [
+      "GA",
+      "Maths",
+      "Reasoning"
+    ],
+    "CBT-2": [
+      "GA",
+      "Maths",
+      "Reasoning"
+    ]
+  },
+  "salary": {
+    "pay_levels": "Level 2 to Level 6"
+  },
+  "promotion": "As per Railway rules",
+  "posting": "Across India",
+  "career_growth": [
+    "Junior",
+    "Senior",
+    "Supervisory"
+  ],
+  "training": "Induction",
+  "books": [
+    "Lucent GK",
+    "RS Aggarwal"
+  ],
+  "preparation_strategy": [
+    "Mock tests",
+    "Previous papers"
+  ],
+  "faqs": [
+    {
+      "q": "Negative marking?",
+      "a": "Yes, as per notification."
+    }
+  ]
+}
